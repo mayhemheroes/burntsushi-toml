@@ -1,0 +1,6 @@
+[table]
+a = 1
+b = "two"
+
+[table.sub]
+c = [1, 2, 3]
